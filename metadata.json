@@ -1,0 +1,5 @@
+{
+  "name": "AI to LEAN4",
+  "description": "An AI-powered tool that translates natural language math problems into step-by-step proofs and formal Lean4 code.",
+  "requestFramePermissions": []
+}
